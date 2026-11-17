@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Deutsch" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Banditen lassen keine epische Beute fallen" />
+		<string id="BDDEL_rOjAjQq" text="Einstellungen" />
+		<string id="BDDEL_ndToSCT" text="Banditen lassen Gegenstände der Qualität Fein fallen" />
+		<string id="BDDEL_LueIWPz" text="Erlaubt Banditen, Gegenstände der Qualität Fein fallen zu lassen. [Standard: aktiviert]" />
+		<string id="BDDEL_rPBOfvB" text="Banditen lassen Gegenstände der Qualität Meisterwerk fallen" />
+		<string id="BDDEL_BWmoRao" text="Erlaubt Banditen, Gegenstände der Qualität Meisterwerk fallen zu lassen. [Standard: deaktiviert]" />
+		<string id="BDDEL_SnGcxSF" text="Banditen lassen Gegenstände der Qualität Legendär fallen" />
+		<string id="BDDEL_mt1iFxr" text="Erlaubt Banditen, Gegenstände der Qualität Legendär fallen zu lassen. [Standard: deaktiviert]" />
+		<string id="BDDEL_xNrw4Dd" text="Technische Einstellungen" />
+		<string id="BDDEL_zJuMrbJ" text="Protokollierung für Debugging" />
+		<string id="BDDEL_KccMdCs" text="Protokollierung für Debugging (nur Englisch). [Standard: deaktiviert]" />
+	</strings>
+</base>

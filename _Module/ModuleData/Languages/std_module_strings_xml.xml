@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Bandits Don't Drop Epic Loot" />
+		<string id="BDDEL_rOjAjQq" text="Settings" />
+		<string id="BDDEL_ndToSCT" text="Bandits Drop Fine Quality Items" />
+		<string id="BDDEL_LueIWPz" text="Allow bandits to drop Fine quality items. [Default: true]" />
+		<string id="BDDEL_rPBOfvB" text="Bandits Drop Masterwork Quality Items" />
+		<string id="BDDEL_BWmoRao" text="Allow bandits to drop Masterwork quality items. [Default: false]" />
+		<string id="BDDEL_SnGcxSF" text="Bandits Drop Legendary Quality Items" />
+		<string id="BDDEL_mt1iFxr" text="Allow bandits to drop Legendary quality items. [Default: false]" />
+		<string id="BDDEL_xNrw4Dd" text="Technical settings" />
+		<string id="BDDEL_zJuMrbJ" text="Logging for debugging" />
+		<string id="BDDEL_KccMdCs" text="Logging for debugging (English only). [Default: false]" />
+	</strings>
+</base>

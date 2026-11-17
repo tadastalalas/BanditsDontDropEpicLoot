@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Русский" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Бандиты не роняют эпическую добычу" />
+		<string id="BDDEL_rOjAjQq" text="Настройки" />
+		<string id="BDDEL_ndToSCT" text="Бандиты роняют предметы качества «Отличный»" />
+		<string id="BDDEL_LueIWPz" text="Разрешить бандитам ронять предметы качества «Отличный». [По умолчанию: включено]" />
+		<string id="BDDEL_rPBOfvB" text="Бандиты роняют предметы качества «Шедевр»" />
+		<string id="BDDEL_BWmoRao" text="Разрешить бандитам ронять предметы качества «Шедевр». [По умолчанию: отключено]" />
+		<string id="BDDEL_SnGcxSF" text="Бандиты роняют предметы качества «Легендарный»" />
+		<string id="BDDEL_mt1iFxr" text="Разрешить бандитам ронять предметы качества «Легендарный». [По умолчанию: отключено]" />
+		<string id="BDDEL_xNrw4Dd" text="Технические настройки" />
+		<string id="BDDEL_zJuMrbJ" text="Логирование для отладки" />
+		<string id="BDDEL_KccMdCs" text="Логирование для отладки (только на английском). [По умолчанию: отключено]" />
+	</strings>
+</base>

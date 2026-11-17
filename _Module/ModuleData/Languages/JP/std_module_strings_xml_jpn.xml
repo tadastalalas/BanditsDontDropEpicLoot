@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="盗賊はエピックな戦利品を落とさない" />
+		<string id="BDDEL_rOjAjQq" text="設定" />
+		<string id="BDDEL_ndToSCT" text="盗賊が上質品質のアイテムを落とす" />
+		<string id="BDDEL_LueIWPz" text="盗賊が上質品質のアイテムを落とすことを許可します。[デフォルト: 有効]" />
+		<string id="BDDEL_rPBOfvB" text="盗賊が名匠品質のアイテムを落とす" />
+		<string id="BDDEL_BWmoRao" text="盗賊が名匠品質のアイテムを落とすことを許可します。[デフォルト: 無効]" />
+		<string id="BDDEL_SnGcxSF" text="盗賊が伝説品質のアイテムを落とす" />
+		<string id="BDDEL_mt1iFxr" text="盗賊が伝説品質のアイテムを落とすことを許可します。[デフォルト: 無効]" />
+		<string id="BDDEL_xNrw4Dd" text="技術設定" />
+		<string id="BDDEL_zJuMrbJ" text="デバッグ用ログ" />
+		<string id="BDDEL_KccMdCs" text="デバッグ用ログ（英語のみ）。[デフォルト: 無効]" />
+	</strings>
+</base>
