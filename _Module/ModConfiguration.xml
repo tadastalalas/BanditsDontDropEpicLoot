@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModConfiguration>
+    <Settings>
+        <AllowFine>true</AllowFine>
+        <AllowMasterwork>false</AllowMasterwork>
+        <AllowLegendary>false</AllowLegendary>
+    </Settings>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

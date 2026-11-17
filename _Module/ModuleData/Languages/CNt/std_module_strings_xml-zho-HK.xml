@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="強盜不掉落史詩戰利品" />
+		<string id="BDDEL_rOjAjQq" text="設定" />
+		<string id="BDDEL_ndToSCT" text="強盜掉落精良品質物品" />
+		<string id="BDDEL_LueIWPz" text="允許強盜掉落精良品質的物品。[ 預設：啟用 ]" />
+		<string id="BDDEL_rPBOfvB" text="強盜掉落大師級品質物品" />
+		<string id="BDDEL_BWmoRao" text="允許強盜掉落大師級品質的物品。[ 預設：停用 ]" />
+		<string id="BDDEL_SnGcxSF" text="強盜掉落傳奇品質物品" />
+		<string id="BDDEL_mt1iFxr" text="允許強盜掉落傳奇品質的物品。[ 預設：停用 ]" />
+		<string id="BDDEL_xNrw4Dd" text="技術設定" />
+		<string id="BDDEL_zJuMrbJ" text="除錯日誌" />
+		<string id="BDDEL_KccMdCs" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
+	</strings>
+</base>

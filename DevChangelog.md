@@ -1,0 +1,25 @@
+## BDDEL v1.5.7.0
+
+- Migrated to the standard mod layout. No gameplay change; save compatibility: none (the mod saves nothing).
+- csproj: `Bannerlord.BuildResourcesLite.Sdk/1.2.3.41`, `netstandard2.0`, one DLL per game version (`$(ModuleId).v$(GameVersion)`) loaded by `Bannerlord.ModuleLoader.Injector` 1.0.1.50.
+  - `<Version>` 1.0.5 → 1.5.7.0. `ModuleName` → `Bandits Don't Drop Epic Loot`. `ModuleUrl` kept (Nexus mod 9009).
+  - Removed `net472;net6` targets, game `HintPath` references, `Bannerlord.BuildResources`, `Nullable`, `IsExternalInit`, `Harmony.Extensions` (unused).
+  - `Bannerlord.MCM` 5.13.1 (`IncludeAssets="compile"`).
+  - Kept `Lib.Harmony` 2.3.3 and `BUTR.Harmony.Analyzer` 1.0.1.50.
+- `_Module\SubModule.xml`: single `Bannerlord Module Loader` SubModule entry; Harmony first via `$harmonyversion$`; MCM optional (`DependedModuleMetadata` with `$mcmversion$`, no longer in `DependedModules`).
+  - Dropped the `StoryMode` and `CustomBattle` dependencies: no code uses them.
+- Files moved/split (namespace = folder, file-scoped):
+  - `SubModule.cs` held everything; now only `SubModule`.
+  - `GetLootedItemFromTroopPatch` → `Patches\DefaultBattleRewardModelPatch.cs` `DefaultBattleRewardModelPatch` (class-level `[HarmonyPatch]`, Postfix); quality gate → `Core\LootRules.cs` `IsRestricted`.
+  - MCM `ModSettings` → `Data\MCMSettings.cs` `MCMSettings`.
+  - Added a null check on `character` (old code had none).
+- `SubModule`: `PatchAll` still in `OnSubModuleLoad`, now with the assembly passed explicitly (module loader); `UnpatchAll` in `OnSubModuleUnloaded`; Harmony id unchanged (`ModInfo.HarmonyId` = `BanditsDontDropEpicLoot`). `ModSettings.Reload()` in `OnGameStart`, campaign only.
+- Settings: MCM when loaded, else `_Module\ModConfiguration.xml` (`Core\ModSettings.cs`, `Data\ModConfiguration.cs`). Sections `Settings` (`AllowFine` true, `AllowMasterwork` false, `AllowLegendary` false), `TechnicalSettings` (`LoggingEnabled` false); keys = the old MCM property names.
+  - Before: MCM `Instance == null` blocked all three qualities (`settings?.AllowX != true`); now the xml defaults apply.
+  - New `LoggingEnabled` ("Technical settings", GroupOrder 1, default false).
+  - MCM Id `BanditsDontDropEpicLoot` and `FormatType` `json` kept (released). Group "Settings" label kept.
+- Logging: new `Diagnostics\BddelLog.cs` → `Modules\BanditsDontDropEpicLoot\logs\`. Debug line when a looted item's quality is removed.
+- Texts: new `Core\Texts.cs`; all MCM labels/hints moved there (were plain literals). Added `BDDEL_OboUSm8`, `BDDEL_rOjAjQq`, `BDDEL_ndToSCT`, `BDDEL_LueIWPz`, `BDDEL_rPBOfvB`, `BDDEL_BWmoRao`, `BDDEL_SnGcxSF`, `BDDEL_mt1iFxr`, `BDDEL_xNrw4Dd`, `BDDEL_zJuMrbJ`, `BDDEL_KccMdCs` (English + 12 languages).
+- Verified against 1.5.7 source, all unchanged, no `#if`: `DefaultBattleRewardModel.GetLootedItemFromTroop(CharacterObject, float)` (public override), `EquipmentElement(ItemObject, ItemModifier, ItemObject, bool)`, `ItemModifier.ItemQuality`, `ItemQuality`, `CharacterObject.Occupation`, `Occupation.Bandit`.
+- No changelog existed: created `_Module\Changelog.txt`, this file, `FEATURES.md`, `.github\copilot-instructions.md`; rewrote `NexusDescription.txt` in the template style.
+- Test: `..\Build-AllVersions.ps1`; with and without MCM: bandit loot per quality setting, non-bandit loot unchanged, `ModConfiguration.xml` missing/broken/partial, `logs\` file with Logging for debugging on.

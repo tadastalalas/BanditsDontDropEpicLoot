@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Haydutlar Destansı Ganimet Düşürmez" />
+		<string id="BDDEL_rOjAjQq" text="Ayarlar" />
+		<string id="BDDEL_ndToSCT" text="Haydutlar İyi kalitede eşya düşürür" />
+		<string id="BDDEL_LueIWPz" text="Haydutların İyi kalitede eşya düşürmesine izin verir. [Varsayılan: etkin]" />
+		<string id="BDDEL_rPBOfvB" text="Haydutlar Ustalık İşi kalitede eşya düşürür" />
+		<string id="BDDEL_BWmoRao" text="Haydutların Ustalık İşi kalitede eşya düşürmesine izin verir. [Varsayılan: devre dışı]" />
+		<string id="BDDEL_SnGcxSF" text="Haydutlar Efsanevi kalitede eşya düşürür" />
+		<string id="BDDEL_mt1iFxr" text="Haydutların Efsanevi kalitede eşya düşürmesine izin verir. [Varsayılan: devre dışı]" />
+		<string id="BDDEL_xNrw4Dd" text="Teknik ayarlar" />
+		<string id="BDDEL_zJuMrbJ" text="Hata ayıklama için günlük kaydı" />
+		<string id="BDDEL_KccMdCs" text="Hata ayıklama için günlük kaydı (yalnızca İngilizce). [Varsayılan: devre dışı]" />
+	</strings>
+</base>

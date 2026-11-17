@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="산적은 에픽 전리품을 떨어뜨리지 않음" />
+		<string id="BDDEL_rOjAjQq" text="설정" />
+		<string id="BDDEL_ndToSCT" text="산적이 고급 품질 아이템을 떨어뜨림" />
+		<string id="BDDEL_LueIWPz" text="산적이 고급 품질 아이템을 떨어뜨리도록 허용합니다. [기본값: 활성화]" />
+		<string id="BDDEL_rPBOfvB" text="산적이 명품 품질 아이템을 떨어뜨림" />
+		<string id="BDDEL_BWmoRao" text="산적이 명품 품질 아이템을 떨어뜨리도록 허용합니다. [기본값: 비활성화]" />
+		<string id="BDDEL_SnGcxSF" text="산적이 전설 품질 아이템을 떨어뜨림" />
+		<string id="BDDEL_mt1iFxr" text="산적이 전설 품질 아이템을 떨어뜨리도록 허용합니다. [기본값: 비활성화]" />
+		<string id="BDDEL_xNrw4Dd" text="기술 설정" />
+		<string id="BDDEL_zJuMrbJ" text="디버깅을 위한 로깅" />
+		<string id="BDDEL_KccMdCs" text="디버깅을 위한 로깅(영어 전용). [기본값: 비활성화]" />
+	</strings>
+</base>

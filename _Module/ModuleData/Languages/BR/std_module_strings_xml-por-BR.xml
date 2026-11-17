@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Bandidos Não Deixam Saque Épico" />
+		<string id="BDDEL_rOjAjQq" text="Configurações" />
+		<string id="BDDEL_ndToSCT" text="Bandidos deixam itens de qualidade Fina" />
+		<string id="BDDEL_LueIWPz" text="Permite que bandidos deixem cair itens de qualidade Fina. [Padrão: habilitado]" />
+		<string id="BDDEL_rPBOfvB" text="Bandidos deixam itens de qualidade Obra-prima" />
+		<string id="BDDEL_BWmoRao" text="Permite que bandidos deixem cair itens de qualidade Obra-prima. [Padrão: desabilitado]" />
+		<string id="BDDEL_SnGcxSF" text="Bandidos deixam itens de qualidade Lendária" />
+		<string id="BDDEL_mt1iFxr" text="Permite que bandidos deixem cair itens de qualidade Lendária. [Padrão: desabilitado]" />
+		<string id="BDDEL_xNrw4Dd" text="Configurações técnicas" />
+		<string id="BDDEL_zJuMrbJ" text="Registro para depuração" />
+		<string id="BDDEL_KccMdCs" text="Registro para depuração (somente em inglês). [Padrão: desabilitado]" />
+	</strings>
+</base>

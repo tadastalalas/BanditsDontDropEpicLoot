@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Italiano" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="I banditi non lasciano bottino epico" />
+		<string id="BDDEL_rOjAjQq" text="Impostazioni" />
+		<string id="BDDEL_ndToSCT" text="I banditi lasciano oggetti di qualità Pregiata" />
+		<string id="BDDEL_LueIWPz" text="Consente ai banditi di lasciare oggetti di qualità Pregiata. [Predefinito: abilitato]" />
+		<string id="BDDEL_rPBOfvB" text="I banditi lasciano oggetti di qualità Capolavoro" />
+		<string id="BDDEL_BWmoRao" text="Consente ai banditi di lasciare oggetti di qualità Capolavoro. [Predefinito: disabilitato]" />
+		<string id="BDDEL_SnGcxSF" text="I banditi lasciano oggetti di qualità Leggendaria" />
+		<string id="BDDEL_mt1iFxr" text="Consente ai banditi di lasciare oggetti di qualità Leggendaria. [Predefinito: disabilitato]" />
+		<string id="BDDEL_xNrw4Dd" text="Impostazioni tecniche" />
+		<string id="BDDEL_zJuMrbJ" text="Registrazione per il debug" />
+		<string id="BDDEL_KccMdCs" text="Registrazione per il debug (solo in inglese). [Predefinito: disabilitato]" />
+	</strings>
+</base>

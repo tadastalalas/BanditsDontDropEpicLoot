@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Español (LA)" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Los bandidos no sueltan botín épico" />
+		<string id="BDDEL_rOjAjQq" text="Configuraciones" />
+		<string id="BDDEL_ndToSCT" text="Los bandidos sueltan objetos de calidad Fina" />
+		<string id="BDDEL_LueIWPz" text="Permite que los bandidos suelten objetos de calidad Fina. [Predeterminado: activado]" />
+		<string id="BDDEL_rPBOfvB" text="Los bandidos sueltan objetos de calidad Obra maestra" />
+		<string id="BDDEL_BWmoRao" text="Permite que los bandidos suelten objetos de calidad Obra maestra. [Predeterminado: desactivado]" />
+		<string id="BDDEL_SnGcxSF" text="Los bandidos sueltan objetos de calidad Legendaria" />
+		<string id="BDDEL_mt1iFxr" text="Permite que los bandidos suelten objetos de calidad Legendaria. [Predeterminado: desactivado]" />
+		<string id="BDDEL_xNrw4Dd" text="Configuraciones técnicas" />
+		<string id="BDDEL_zJuMrbJ" text="Registro para depuración" />
+		<string id="BDDEL_KccMdCs" text="Registro para depuración (solo en inglés). [Predeterminado: desactivado]" />
+	</strings>
+</base>

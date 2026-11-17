@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Français" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Les bandits ne lâchent pas de butin épique" />
+		<string id="BDDEL_rOjAjQq" text="Paramètres" />
+		<string id="BDDEL_ndToSCT" text="Les bandits lâchent des objets de qualité Raffinée" />
+		<string id="BDDEL_LueIWPz" text="Autorise les bandits à lâcher des objets de qualité Raffinée. [Par défaut : activé]" />
+		<string id="BDDEL_rPBOfvB" text="Les bandits lâchent des objets de qualité Chef-d'œuvre" />
+		<string id="BDDEL_BWmoRao" text="Autorise les bandits à lâcher des objets de qualité Chef-d'œuvre. [Par défaut : désactivé]" />
+		<string id="BDDEL_SnGcxSF" text="Les bandits lâchent des objets de qualité Légendaire" />
+		<string id="BDDEL_mt1iFxr" text="Autorise les bandits à lâcher des objets de qualité Légendaire. [Par défaut : désactivé]" />
+		<string id="BDDEL_xNrw4Dd" text="Paramètres techniques" />
+		<string id="BDDEL_zJuMrbJ" text="Journalisation pour le débogage" />
+		<string id="BDDEL_KccMdCs" text="Journalisation pour le débogage (anglais uniquement). [Par défaut : désactivé]" />
+	</strings>
+</base>

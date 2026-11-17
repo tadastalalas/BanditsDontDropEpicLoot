@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Polski" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="Bandyci nie upuszczają epickich łupów" />
+		<string id="BDDEL_rOjAjQq" text="Ustawienia" />
+		<string id="BDDEL_ndToSCT" text="Bandyci upuszczają przedmioty jakości Wyborna" />
+		<string id="BDDEL_LueIWPz" text="Pozwala bandytom upuszczać przedmioty jakości Wyborna. [Domyślnie: włączone]" />
+		<string id="BDDEL_rPBOfvB" text="Bandyci upuszczają przedmioty jakości Arcydzieło" />
+		<string id="BDDEL_BWmoRao" text="Pozwala bandytom upuszczać przedmioty jakości Arcydzieło. [Domyślnie: wyłączone]" />
+		<string id="BDDEL_SnGcxSF" text="Bandyci upuszczają przedmioty jakości Legendarna" />
+		<string id="BDDEL_mt1iFxr" text="Pozwala bandytom upuszczać przedmioty jakości Legendarna. [Domyślnie: wyłączone]" />
+		<string id="BDDEL_xNrw4Dd" text="Ustawienia techniczne" />
+		<string id="BDDEL_zJuMrbJ" text="Rejestrowanie do debugowania" />
+		<string id="BDDEL_KccMdCs" text="Rejestrowanie do debugowania (tylko w języku angielskim). [Domyślnie: wyłączone]" />
+	</strings>
+</base>

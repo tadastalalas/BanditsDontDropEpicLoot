@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="简体中文" />
+	</tags>
+	<strings>
+		<string id="BDDEL_OboUSm8" text="强盗不掉落史诗战利品" />
+		<string id="BDDEL_rOjAjQq" text="设定" />
+		<string id="BDDEL_ndToSCT" text="强盗掉落精良品质物品" />
+		<string id="BDDEL_LueIWPz" text="允许强盗掉落精良品质的物品。[ 预设：启用 ]" />
+		<string id="BDDEL_rPBOfvB" text="强盗掉落大师级品质物品" />
+		<string id="BDDEL_BWmoRao" text="允许强盗掉落大师级品质的物品。[ 预设：停用 ]" />
+		<string id="BDDEL_SnGcxSF" text="强盗掉落传奇品质物品" />
+		<string id="BDDEL_mt1iFxr" text="允许强盗掉落传奇品质的物品。[ 预设：停用 ]" />
+		<string id="BDDEL_xNrw4Dd" text="技术设定" />
+		<string id="BDDEL_zJuMrbJ" text="除错日志" />
+		<string id="BDDEL_KccMdCs" text="除错日志（仅限英文）。[ 预设：停用 ]" />
+	</strings>
+</base>
