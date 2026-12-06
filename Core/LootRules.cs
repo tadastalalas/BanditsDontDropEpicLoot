@@ -3,7 +3,7 @@ using TaleWorlds.Core;
 
 namespace BanditsDontDropEpicLoot.Core;
 
-// Read-only rules used by the loot patch.
+// Read-only rules used by the battle reward model wrapper.
 internal static class LootRules
 {
     // A bandit's looted item of this quality must lose its quality.

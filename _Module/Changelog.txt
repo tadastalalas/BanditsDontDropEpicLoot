@@ -1,4 +1,8 @@
-﻿BDDEL v1.5.7.0 :
+﻿BDDEL v1.5.7.1 :
+
+- Bandit loot quality settings now also work alongside other mods that change battle rewards. If another mod replaces battle rewards completely, put this mod below it in the load order.
+
+BDDEL v1.5.7.0 :
 
 - Updated for game version 1.5.7. Game versions 1.5.7, 1.4.8 and 1.4.7 are in the same download.
 - Mod Configuration Menu is no longer required. Without it, change the settings in Modules\BanditsDontDropEpicLoot\ModConfiguration.xml.
