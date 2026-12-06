@@ -6,8 +6,6 @@ namespace BanditsDontDropEpicLoot.Core;
 internal static class ModInfo
 {
     internal const string ModuleId = "BanditsDontDropEpicLoot";
-    // Released Harmony id (same text as the ModuleId).
-    internal const string HarmonyId = ModuleId;
     internal const string ConfigurationFileName = "ModConfiguration.xml";
     internal const string LogFolderName = "logs";
 

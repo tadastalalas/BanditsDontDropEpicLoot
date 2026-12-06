@@ -1,3 +1,17 @@
+## BDDEL v1.5.7.1
+
+- `Models\BddelBattleRewardModel.cs` wraps the active `BattleRewardModel` (was a Harmony Postfix on `DefaultBattleRewardModel.GetLootedItemFromTroop`, `Patches\DefaultBattleRewardModelPatch.cs`, deleted).
+  - Why: the patch only ran while `DefaultBattleRewardModel` was still called. War Sails' `NavalDLCBattleRewardModel` and Story Mode's `StoryModeBattleRewardModel` happen to forward this call to their `BaseModel`, but any mod that replaces the battle reward model without forwarding silently turned the feature off.
+  - `GetLootedItemFromTroop`: calls `BaseModel.GetLootedItemFromTroop(character, targetValue)` first, then strips the quality with the same gate (`LootRules.IsRestricted`), null checks and debug line as the old Postfix. Every other member (all abstract, no virtual ones) forwards to `BaseModel`.
+  - Registered in `SubModule.OnGameStart` (campaign only, after `ModSettings.Reload()`) with `AddModel(new BddelBattleRewardModel())` typed concretely, so the `AddModel<T>(MBGameModel<T>)` overload sets `BaseModel`. New debug line logs the wrapped model's type once per campaign start.
+  - Checked in 1.4.8 and 1.5.7 source: `BattleRewardModel` member list identical (no `#if`); `DefaultBattleRewardModel` never calls `GetLootedItemFromTroop` itself; callers (`MapEvent`, 1.5.7 `BattleWreckageCampaignBehavior`) go through `Campaign.Current.Models.BattleRewardModel`; no `is DefaultBattleRewardModel` checks.
+- `SubModule`: removed the mod's own `Harmony` instance, `PatchAll` (`OnSubModuleLoad`) and `UnpatchAll` (`OnSubModuleUnloaded`): the mod has no Harmony patches left. `Core\ModInfo.cs`: removed `HarmonyId`.
+  - Harmony stays required: the generated `Bannerlord.ModuleLoader.BanditsDontDropEpicLoot.dll` uses it to forward `MBSubModuleBase` calls to the per-version DLL. `Lib.Harmony`, `BUTR.Harmony.Analyzer` and the `Bannerlord.Harmony` entries in `_Module\SubModule.xml` unchanged.
+  - Side effect: the old `UnpatchAll("BanditsDontDropEpicLoot")` (id = ModuleId) could also remove the module loader's patches on unload; gone now.
+- `_Module\Changelog.txt`: player line for v1.5.7.1. `NexusDescription.txt` Compatibility: Harmony patch line → wrapper + load-order note. `.github\copilot-instructions.md`, `FEATURES.md` updated.
+- Save compatibility: none (models are not saved; the mod saves nothing).
+- Test: `..\Build-AllVersions.ps1` (1.5.7, 1.4.8, 1.4.7 build, 0 warnings); in game with and without War Sails, sandbox and Story Mode: bandit loot per quality setting, non-bandit loot unchanged, renown/influence/morale/prisoners after battle unchanged; log line "Battle reward model wraps …" with Logging for debugging on.
+
 ## BDDEL v1.5.7.0
 
 - Migrated to the standard mod layout. No gameplay change; save compatibility: none (the mod saves nothing).
