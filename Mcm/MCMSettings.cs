@@ -1,11 +1,12 @@
 using BanditsDontDropEpicLoot.Core;
+using BanditsDontDropEpicLoot.Data;
 using MCM.Abstractions.Attributes;
 using MCM.Abstractions.Attributes.v2;
 using MCM.Abstractions.Base.Global;
 
-namespace BanditsDontDropEpicLoot.Data;
+namespace BanditsDontDropEpicLoot.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into BanditsDontDropEpicLoot.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {
     // Released Id and format: changing either resets every player's saved settings.

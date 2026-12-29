@@ -23,4 +23,4 @@ dotnet build BanditsDontDropEpicLoot.csproj -c Release
 
 ## License
 
-MIT, see [LICENSE.txt](LICENSE.txt).
+MIT, see [LICENSE.txt](_Module/LICENSE.txt).
